@@ -44,7 +44,7 @@ jobs:
         shell: Rscript {0}
 
       - name: Upload analysis results to GitHub
-        uses: github/codeql-action/upload-sarif@v4.39.1
+        uses: github/codeql-action/upload-sarif@v4.39.5
         with:
           sarif_file: lintr-results.sarif
           wait-for-processing: true
