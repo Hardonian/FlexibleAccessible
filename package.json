@@ -48,7 +48,8 @@
     "redis-errors": "^1.2.0",
     "standard-as-callback": "^2.1.0",
     "turbo": "^2.10.12",
-    "typescript": "^5.8.2"
+    "typescript": "^5.8.2",
+    "@playwright/test": "1.62.1"
   },
   "engines": {
     "node": ">=20.0.0"
