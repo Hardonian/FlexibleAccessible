@@ -55,10 +55,10 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.6",
+    "@hono/node-server": "^2.1.11",
     "@prisma/client": "^6.18.0",
     "hono": "^4.13.14",
-    "msgpackr": "2.1.0",
+    "msgpackr": "2.1.4",
     "next": "^16.4.3",
     "nodemailer": "^10.2.1"
   },
