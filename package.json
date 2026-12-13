@@ -38,7 +38,7 @@
     "verify:closure": "node scripts/verify-release.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.12.1",
+    "@axe-core/playwright": "^4.14.1",
     "@ioredis/commands": "^2.4.0",
     "@playwright/experimental-ct-react": "^1.62.1",
     "@types/node": "^26.2.0",
