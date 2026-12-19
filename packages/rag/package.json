@@ -13,7 +13,7 @@
     "@aros/shared": "*"
   },
   "devDependencies": {
-    "tsx": "^4.23.13",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   }
