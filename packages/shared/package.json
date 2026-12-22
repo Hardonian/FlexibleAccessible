@@ -29,7 +29,7 @@
   "dependencies": {
     "@types/bcrypt": "^6.0.0",
     "bcrypt": "^6.0.0",
-    "bullmq": "^5.80.2",
+    "bullmq": "^6.9.0",
     "ioredis": "^6.1.1",
     "vitest": "^5.1.2"
   }
