@@ -61,7 +61,7 @@
     "hono": "^4.13.23",
     "msgpackr": "2.1.4",
     "next": "^16.5.1",
-    "nodemailer": "^10.2.1"
+    "nodemailer": "^10.6.7"
   },
   "overrides": {
     "@prisma/config": {
