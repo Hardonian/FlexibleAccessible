@@ -52,7 +52,7 @@
     "@playwright/experimental-ct-react": "^1.62.1",
     "@playwright/test": "1.62.1",
     "@testing-library/dom": "^10.4.0",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@types/nodemailer": "^8.0.2",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
