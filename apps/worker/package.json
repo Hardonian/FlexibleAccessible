@@ -21,8 +21,8 @@
     "bullmq": "^5.80.2",
     "ioredis": "^6.1.1",
     "openai": "^7.13.0",
-    "playwright": "^1.66.0",
-    "tsx": "^4.23.13"
+    "playwright": "^1.61.1",
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
     "@types/node": "^26.2.0",
