@@ -58,7 +58,7 @@
   "dependencies": {
     "@hono/node-server": "^2.1.13",
     "@prisma/client": "^6.18.0",
-    "hono": "^4.13.23",
+    "hono": "^4.13.28",
     "msgpackr": "2.1.4",
     "next": "^16.5.1",
     "nodemailer": "^10.6.7"
