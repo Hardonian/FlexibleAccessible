@@ -70,7 +70,7 @@
     "@rollup/plugin-terser": {
       "serialize-javascript": "7.0.5"
     },
-    "vite": "8.0.16",
+    "vite": "8.4.6",
     "body-parser": ">=2.4.0",
     "typescript": "^5.8.2",
     "esbuild": ">=0.28.1",
@@ -79,7 +79,8 @@
     "proxy-addr": ">=2.0.8",
     "sharp": ">=0.35.5",
     "zod": ">=4.6.6",
-    "deepmerge-ts": "7.1.5"
+    "deepmerge-ts": "7.1.5",
+    "parse5": "8.1.1"
   },
   "allowScripts": {
     "@prisma/engines": true,
