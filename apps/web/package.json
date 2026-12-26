@@ -33,7 +33,7 @@
     "clsx": "^2.1.0",
     "ioredis": "^6.1.1",
     "jose": "^6.2.18",
-    "lucide-react": "^1.47.0",
+    "lucide-react": "^1.96.0",
     "next": "^16.5.1",
     "nodemailer": "10.6.7",
     "postcss": "^8.5.26",
