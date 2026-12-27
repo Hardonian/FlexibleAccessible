@@ -20,7 +20,7 @@
     "@aros/config": "*",
     "@aros/db": "*",
     "@aros/shared": "*",
-    "@modelcontextprotocol/sdk": "^1.32.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@types/bcrypt": "^6.0.0",
     "bcrypt": "^6.0.0",
     "bullmq": "^6.9.0",
