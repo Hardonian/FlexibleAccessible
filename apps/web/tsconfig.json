@@ -50,6 +50,9 @@
       "@aros/core-services": [
         "../../packages/core-services/src"
       ],
+      "@aros/mcp-server/billing": [
+        "../../packages/mcp-server/src/billing.ts"
+      ],
       "@aros/stakeholders": [
         "../../packages/stakeholders/src"
       ],

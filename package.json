@@ -42,6 +42,7 @@
     "@ioredis/commands": "^2.4.0",
     "@playwright/experimental-ct-react": "^1.62.1",
     "@types/node": "^26.2.0",
+    "@types/react": "^19.3.4",
     "cluster-key-slot": "^1.1.2",
     "lodash.defaults": "^4.2.0",
     "prettier": "^3.10.3",

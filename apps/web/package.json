@@ -25,6 +25,7 @@
     "@aros/core-services": "*",
     "@aros/db": "*",
     "@aros/integrations": "*",
+    "@aros/mcp-server": "*",
     "@aros/shared": "*",
     "@aros/stakeholders": "*",
     "@aros/ui": "*",
